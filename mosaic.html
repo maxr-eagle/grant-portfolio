@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mosaic, Case Study · Grant Jerry</title>
+  <meta name="description" content="Mosaic: a visual space to collect ideas and get feedback you can act on. How I led product for a four-person team, from brief to live app in 8 weeks." />
+  <meta property="og:title" content="Mosaic, Case Study · Grant Jerry" />
+  <meta property="og:description" content="From “looks nice” to feedback you can act on. How I led product on Mosaic, brief to live app in 8 weeks." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://grantjerry.vercel.app/mosaic" />
+  <meta property="og:image" content="https://grantjerry.vercel.app/assets/mosaic/canvas-ai.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://grantjerry.vercel.app/assets/mosaic/canvas-ai.jpg" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/icon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles/main.css" />
+  <style>
+    /* Mosaic page only: short looping demo clips, styled like .shot images */
+    .shot video { width: 100%; display: block; aspect-ratio: 1280 / 700; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); box-shadow: var(--shadow); }
+    .shot figcaption b { color: var(--ink); font-weight: 600; }
+    .journey { margin-bottom: 22px; }
+    .journey h3 { font-family: var(--sans); font-size: 1.02rem; font-weight: 700; letter-spacing: 0; }
+    .states .st.hl { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+    .people { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 8px; }
+    .people .cap p { font-family: var(--serif); font-size: 1.1rem; color: var(--ink); margin: 8px 0 0; }
+    .people .cap ul { margin: 12px 0 0; padding-left: 18px; color: var(--muted); font-size: .95rem; }
+    .credits { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+    @media (max-width: 860px) { .people { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/">Grant Jerry</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="/#capabilities">Capabilities</a>
+        <a href="/#work">Work</a>
+        <a href="/#approach">Approach</a>
+        <a href="/#faq">FAQ</a>
+        <a class="nav-cta" href="/#contact">Connect</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="cs-hero">
+    <div class="wrap">
+      <a class="back" href="/">← Back to home</a>
+      <p class="eyebrow" style="margin-top:28px;">Case study · Collabsprint 8-week sprint · Feedback you can act on</p>
+      <h1>Turning <span class="b">“looks nice”</span> into feedback you can <span class="i">act on.</span></h1>
+      <p class="lead" style="max-width:52ch;margin-top:22px;">Mosaic is a visual space where people collect ideas for something
+        they’re planning, shape them into a direction, and get specific feedback through one link. I led product for a
+        four-person team that took it from a brief to a live app in 8 weeks.</p>
+      <div class="cs-meta">
+        <span class="chip">Role · Product Manager &amp; team rep</span>
+        <span class="chip">Team · Product, design, 2 engineers</span>
+        <span class="chip">Timeline · 26 Oct to 18 Dec 2026</span>
+        <span class="chip">Status · Live</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <figure class="shot full reveal">
+      <img src="/assets/mosaic/canvas-ai.jpg" alt="Mosaic canvas: a direction holding an image and a portfolio link, with the AI assistant suggesting a grouping the creator can keep, edit or dismiss" width="1600" height="875" />
+      <figcaption>The canvas, with the optional AI assistant open. Nothing changes until you keep a suggestion.</figcaption>
+    </figure>
+  </div>
+
+  <!-- At a glance -->
+  <section>
+    <div class="wrap">
+      <div class="glance reveal">
+        <div class="box"><h4>What it is</h4><p>One place to collect references, explain why they matter, and share them with one link. Reviewers comment beside the exact idea, with no account.</p></div>
+        <div class="box"><h4>My role</h4><p>Product manager and team rep. I ran the research, wrote the requirements, kept the backlog, and made the scope calls. I also led the Demo Day presentation.</p></div>
+        <div class="box"><h4>The big calls</h4><p>Build for feedback, not just collecting. No accounts for reviewers. Phones first. Fix lost work before anything new. AI only when asked.</p></div>
+        <div class="box"><h4>Status</h4><p>Live at <a href="https://mosaic.collabsprint.academy/">mosaic.collabsprint.academy</a>, demoed on 17 December and handed over to Collabsprint.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Numbers -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="stats reveal">
+        <div class="stat"><div class="n">20</div><div class="l">people surveyed across two rounds</div></div>
+        <div class="stat"><div class="n">4 of 4</div><div class="l">outside testers finished the whole journey without help</div></div>
+        <div class="stat"><div class="n">5 / 5</div><div class="l">ease rating from our Lyssna tester</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="prose" style="padding-top:0;">
+    <div class="wrap narrow">
+      <p class="section-label reveal">The problem</p>
+      <p class="pull reveal">"Collecting ideas is easy. Getting useful feedback on them isn't."</p>
+      <p class="reveal">Picture someone planning something big: a wedding, a new flat, a product launch. Their ideas are
+        on Pinterest, in screenshots and in notes apps. They can see how it all fits together. Nobody else can.</p>
+      <p class="reveal">So they post a few screenshots in the group chat and ask what people think. What comes back is
+        “looks nice”. Nobody says which image they mean, or why, and the person is no closer to deciding.</p>
+      <p class="reveal">It isn't just a personal annoyance. The Interaction Design Foundation calls ambiguous feedback
+        <a href="https://ixdf.org/literature/article/how-to-get-meaningful-design-feedback-from-your-clients" target="_blank" rel="noopener">one of the main causes of project delays and cost overruns</a>
+        in creative work.</p>
+      <div class="quote reveal" style="margin-top:28px;">
+        <p>“The lesser one gets lost.”</p>
+        <div class="by">A creative in our survey, on juggling two directions for one project</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <p class="section-label reveal">What I learnt from users</p>
+      <p class="lead reveal" style="max-width:60ch;margin-bottom:28px;">Seven rounds of research over 8 weeks. Early
+        surveys set the direction. Later, live and unaided tests checked it against how people actually behaved.</p>
+      <div class="tbl-wrap reveal">
+        <table class="data">
+          <thead><tr><th>When</th><th>Method</th><th>What we learnt</th></tr></thead>
+          <tbody>
+            <tr><td class="fig">Weeks 1–2</td><td>Survey of 20</td><td>11 creatives, then 9 people planning events, homes and launches (widened on our mentor's advice). Specific feedback was the top pain.</td></tr>
+            <tr><td class="fig">Weeks 3–4</td><td>Live-app tests</td><td>The first build went to all 20 respondents and 12 tried it, mostly on phones. One lost saved work.</td></tr>
+            <tr><td class="fig">Weeks 3–4</td><td>Design and phone review</td><td>Mixed wording across screens, and layouts that broke at phone width.</td></tr>
+            <tr><td class="fig">Week 7</td><td>Lyssna test of the live app</td><td>Finished all 5 steps unaided and rated ease 5 of 5. Resizing and linking references were confusing.</td></tr>
+            <tr><td class="fig">Week 7</td><td>Screen-shared test swap</td><td>Team Neon used Mosaic live while we watched and asked questions.</td></tr>
+            <tr><td class="fig">Weeks 7–8</td><td>Unaided launch tests</td><td>3 more outside testers completed the whole journey with no help.</td></tr>
+            <tr><td class="fig">Week 8</td><td>Competitor review scan</td><td>Milanote and Miro reviews complain about logins, paywalls, weak mobile apps and hard-to-find assets.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="section-label reveal" style="margin-top:56px;">Every finding changed the product</p>
+      <div class="map reveal">
+        <div class="from"><b>Vague feedback is the number one pain.</b> “Remembering why I decided” ranked last.</div>
+        <div class="arrow">→</div>
+        <div class="to">Comments sit beside the exact reference they're about. Recording the final decision can wait.</div>
+
+        <div class="from"><b>6 of 9 share plans as screenshots in chat,</b> and 5 of 9 ask partners, family or small teams.</div>
+        <div class="arrow">→</div>
+        <div class="to">Reviewers open one link, with no account.</div>
+
+        <div class="from"><b>Most testers used phones,</b> and the first build broke at phone width.</div>
+        <div class="arrow">→</div>
+        <div class="to">Purpose-built phone screens, not a squeezed desktop.</div>
+
+        <div class="from"><b>AI rated 4.2 of 5,</b> but only if it never invents references.</div>
+        <div class="arrow">→</div>
+        <div class="to">AI runs only when asked, on the creator's own material.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Users and journeys -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <p class="section-label reveal">Two people, one project</p>
+      <p class="lead reveal" style="max-width:60ch;margin-bottom:28px;">Mosaic has two users who never use it the same
+        way. Names and quotes below are illustrative; the needs come from the research.</p>
+      <div class="people reveal">
+        <div class="cap">
+          <h3>The creator</h3>
+          <p>“I can see how it all fits. I just can't get useful feedback.”</p>
+          <ul><li>Collects on Pinterest, in screenshots and notes</li><li>Shares plans as screenshots in chat</li><li>Works mostly from a phone</li><li>Welcomes AI help, if it never invents references</li></ul>
+        </div>
+        <div class="cap">
+          <h3>The reviewer</h3>
+          <p>“Just send me the link. I'm not making another account.”</p>
+          <ul><li>A partner, family member, client or collaborator</li><li>Opens the link from chat, usually on a phone</li><li>Will comment, but won't sign up or edit</li><li>Needs to know which idea a comment is about</li></ul>
+        </div>
+      </div>
+
+      <div class="journey reveal" style="margin-top:40px;">
+        <h3>Creator journey</h3>
+        <div class="states">
+          <span class="st">Sign up</span><span class="sep">→</span><span class="st">Create a project</span><span class="sep">→</span><span class="st">Add images, links, notes</span><span class="sep">→</span><span class="st">Group into directions</span><span class="sep">→</span><span class="st hl">Share one link</span><span class="sep">→</span><span class="st">Read feedback and decide</span>
+        </div>
+      </div>
+      <div class="journey reveal">
+        <h3>Reviewer journey</h3>
+        <div class="states">
+          <span class="st hl">Gets the link in chat</span><span class="sep">→</span><span class="st">Opens it, no account</span><span class="sep">→</span><span class="st">Reads the note behind each idea</span><span class="sep">→</span><span class="st">Comments beside a reference</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Decisions -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <p class="section-label reveal">Five calls I made</p>
+      <p class="lead reveal" style="max-width:60ch;margin-bottom:34px;">Each one traces back to what users told us, and
+        each one cost us something.</p>
+      <div class="decisions">
+        <div class="decision reveal">
+          <div class="num">01</div>
+          <div class="type">Focus</div>
+          <h3>Build for feedback, not for collecting</h3>
+          <dl>
+            <dt>The situation</dt><dd>Collecting tools already exist. In the survey, getting specific feedback ranked first and remembering why you decided ranked last.</dd>
+            <dt>What I did</dt><dd>Centred the product on one loop: collect, explain, share, decide. Comments sit beside the exact reference.</dd>
+            <dt>The trade-off</dt><dd>Recording the final decision inside Mosaic waits for a later release.</dd>
+          </dl>
+        </div>
+        <div class="decision reveal">
+          <div class="num">02</div>
+          <div class="type">Access</div>
+          <h3>No account for reviewers</h3>
+          <dl>
+            <dt>The situation</dt><dd>The people giving feedback are partners, family and clients, and they arrive from a chat app.</dd>
+            <dt>What I did</dt><dd>Reviewers open one link and comment with a name and email. The creator can turn the link off.</dd>
+            <dt>The trade-off</dt><dd>Weaker identity. Private image storage and link expiry are next on the list.</dd>
+          </dl>
+        </div>
+        <div class="decision reveal">
+          <div class="num">03</div>
+          <div class="type">Platform</div>
+          <h3>Redesign for phones</h3>
+          <dl>
+            <dt>The situation</dt><dd>Most early testers opened Mosaic on a phone, and the first build broke at phone width.</dd>
+            <dt>What I did</dt><dd>Asked for purpose-built phone screens instead of squeezing the desktop layout.</dd>
+            <dt>The trade-off</dt><dd>A slower feature pace for a few weeks.</dd>
+          </dl>
+        </div>
+        <div class="decision reveal">
+          <div class="num">04</div>
+          <div class="type">Trust</div>
+          <h3>Fix lost work before anything new</h3>
+          <dl>
+            <dt>The situation</dt><dd>A tester's saved images and notes disappeared.</dd>
+            <dt>What I did</dt><dd>Paused feature work until saving was reliable.</dd>
+            <dt>Why</dt><dd>Nobody comes back to a tool that loses their work.</dd>
+          </dl>
+        </div>
+        <div class="decision reveal">
+          <div class="num">05</div>
+          <div class="type">AI</div>
+          <h3>AI only when asked</h3>
+          <dl>
+            <dt>The situation</dt><dd>People welcomed AI help (4.2 of 5), but only if it never invents references.</dd>
+            <dt>What I did</dt><dd>AI suggests groupings and connections on request, from the creator's own material. Nothing changes until they keep a suggestion. We chose Claude through the programme's key over DeepSeek via OpenRouter, with a $10 monthly cap.</dd>
+            <dt>The trade-off</dt><dd>No automatic suggestions, so fewer “magic” moments.</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <p class="section-label reveal">The product</p>
+      <p class="lead reveal" style="max-width:60ch;margin-bottom:28px;">Short clips from the live app, sped up and
+        silent. A reviewer's email address is blurred.</p>
+      <div class="shots reveal">
+        <figure class="shot">
+          <video src="/assets/mosaic/capture.mp4" poster="/assets/mosaic/poster-capture.jpg" muted loop playsinline preload="metadata" aria-label="Adding an image and a link to the canvas"></video>
+          <figcaption><b>Collect.</b> Add an image, link or note in one click, and say why a link matters.</figcaption>
+        </figure>
+        <figure class="shot">
+          <video src="/assets/mosaic/group.mp4" poster="/assets/mosaic/poster-group.jpg" muted loop playsinline preload="metadata" aria-label="Grouping references into a direction"></video>
+          <figcaption><b>Explain.</b> Group references into a direction and connect the ideas that belong together.</figcaption>
+        </figure>
+        <figure class="shot">
+          <video src="/assets/mosaic/share.mp4" poster="/assets/mosaic/poster-share.jpg" muted loop playsinline preload="metadata" aria-label="Sharing a project link with comment access"></video>
+          <figcaption><b>Share.</b> One link with comment access, which the creator can turn off. No account needed.</figcaption>
+        </figure>
+        <figure class="shot">
+          <video src="/assets/mosaic/review.mp4" poster="/assets/mosaic/poster-review.jpg" muted loop playsinline preload="metadata" aria-label="A reviewer leaving a comment on one reference"></video>
+          <figcaption><b>Get feedback.</b> A reviewer picks a reference and comments beside it.</figcaption>
+        </figure>
+        <figure class="shot">
+          <video src="/assets/mosaic/ai.mp4" poster="/assets/mosaic/poster-ai.jpg" muted loop playsinline preload="metadata" aria-label="Asking the AI assistant for suggestions"></video>
+          <figcaption><b>Decide, with optional AI.</b> Ask for suggestions only when you want them.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/assets/mosaic/compare.jpg" alt="Compare directions mode with two directions side by side" style="aspect-ratio:1280/700;object-fit:cover;" />
+          <figcaption><b>Compare directions.</b> Two directions side by side, so the weaker one doesn't get lost.</figcaption>
+        </figure>
+      </div>
+      <p class="tbl-note reveal">Built with TypeScript, TanStack Start and React, React Flow, NestJS, PostgreSQL, Cloudflare R2, Better Auth and the Claude API.</p>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section class="prose" style="padding-top:0;">
+    <div class="wrap narrow">
+      <p class="section-label reveal">How it landed</p>
+      <p class="reveal">Mosaic went live on Collabsprint's domain and we demoed it on 17 December. Four people outside
+        the team used it from start to finish without help. Our Lyssna tester rated it 5 out of 5 for ease and, asked
+        whether they'd use it for their next project, said “absolutely”.</p>
+      <div class="quote reveal" style="margin:26px 0;">
+        <p>“It's easy to perform all steps, but resizing and linking reference is kind of confusing.”</p>
+        <div class="by">Our Lyssna tester, on where they hesitated. That's the next fix.</div>
+      </div>
+      <div class="callout reveal">
+        <div class="lbl">What we don't know yet</div>
+        <p>Samples were small and mostly informal, so these are strong signals, not proof. We haven't measured whether
+          feedback actually gets more specific, whether reviewers reply, or whether creators come back.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leading -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <p class="section-label reveal">Keeping a small team moving</p>
+      <p class="lead reveal" style="max-width:60ch;margin-bottom:28px;">The backlog lived in Linear, every issue had an
+        owner and a clear finish line, and I sent our mentor a product report every week. When ideas piled up, one
+        question settled scope: does this strengthen the core loop?</p>
+      <div class="beats">
+        <div class="beat reveal"><div class="bn">1</div><div><h3>A home for the live app</h3><p>The app first ran on a temporary domain outside the programme. I flagged it as a handover risk and worked with Collabsprint to move it to their own domain, with a written handover of who manages what.</p></div></div>
+        <div class="beat reveal"><div class="bn">2</div><div><h3>A testing tool behind a paywall</h3><p>Lyssna's live website tests needed a paid plan. I switched to a survey that links to the live app, and the programme later recommended the same approach to the whole cohort.</p></div></div>
+        <div class="beat reveal"><div class="bn">3</div><div><h3>Momentum in the final weeks</h3><p>Motivation dipped around Weeks 6 and 7. I raised it with our mentor, kept check-ins short, gave every blocker a named owner and thanked the team after each milestone. We still launched and demoed on time.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reflection -->
+  <section class="prose" style="padding-top:0;">
+    <div class="wrap narrow">
+      <p class="section-label reveal">What I'd do differently</p>
+      <p class="reveal">I'd watch people use it much earlier. Surveys told us what hurt; watching someone share their
+        screen told us where they got stuck. Next time I'd run short watched sessions from Week 2.</p>
+      <p class="reveal">I'd also set up the outcome measures before launch, not after. We proved people can use Mosaic.
+        We didn't prove it makes feedback better, because we weren't measuring comment specificity or time to decision
+        from day one.</p>
+    </div>
+  </section>
+
+  <!-- Next -->
+  <section class="prose" style="padding-top:0;">
+    <div class="wrap narrow">
+      <p class="section-label reveal">What's next</p>
+      <div class="hyp reveal">
+        <div class="h"><b>“A or B?” votes</b><p>Reviewers pick a direction and say why, and AI sums up the feedback into a decision.</p></div>
+        <div class="h"><b>Trust and privacy</b><p>Private image storage with expiring links, and optional link expiry.</p></div>
+        <div class="h"><b>Phones</b><p>Pen and eraser, already designed, and simpler resizing and linking.</p></div>
+        <div class="h"><b>A real pilot</b><p>5 to 10 creators with their own reviewers, measuring comment specificity, reviewer response rate, time to decision and return visits.</p></div>
+      </div>
+      <p class="section-label reveal" style="margin-top:48px;">The team</p>
+      <div class="credits reveal">
+        <span class="chip">Grant Jerry · Product</span>
+        <span class="chip">Nimotallahi Shaibu-Salami · Design</span>
+        <span class="chip">Daniel Mbazu · Back end and AI</span>
+        <span class="chip">Emmanuel Chidi · Front end</span>
+        <span class="chip">Jessica Richards · Mentor</span>
+        <span class="chip">Damola · Programme coordinator</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact reveal">
+        <h2>Want the longer version?</h2>
+        <p>Happy to walk through the research, the calls I made and what I'd do next. Or try Mosaic yourself.</p>
+        <div class="links">
+          <a class="btn btn-primary" href="mailto:jerrygrantmax@gmail.com">Email me</a>
+          <a class="btn btn-ghost" href="https://mosaic.collabsprint.academy/" target="_blank" rel="noopener">Try Mosaic</a>
+          <a class="btn btn-ghost" href="/">Back to home</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Grant Jerry · Mosaic case study.</div>
+  </footer>
+
+  <script src="/scripts/main.js"></script>
+  <script>
+    // Play demo clips only while they're on screen; show controls instead if motion is reduced.
+    (function () {
+      var vids = document.querySelectorAll(".shot video");
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
+        vids.forEach(function (v) { v.controls = true; });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () { e.target.controls = true; }); }
+          else e.target.pause();
+        });
+      }, { threshold: 0.35 });
+      vids.forEach(function (v) { io.observe(v); });
+    })();
+  </script>
+</body>
+</html>
